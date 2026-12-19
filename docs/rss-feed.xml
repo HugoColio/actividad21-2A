@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+	<channel>
+		<title>Club de Senderismo Cantabria</title>
+		<description>Web oficial del Club de Senderismo con tema Lagrange.</description>
+		<link></link>
+		<atom:link href="/rss-feed.xml" rel="self" type="application/rss+xml" />
+		
+			<item>
+				<title>Consejos para caminar en invierno</title>
+				
+					<dc:creator>Hugo Colio</dc:creator>
+				
+				
+					<description>&lt;p&gt;En invierno las condiciones meteorológicas cambian muy rápido. Es fundamental vestir por &lt;em&gt;capas&lt;/em&gt; y llevar siempre ropa térmica.&lt;/p&gt;
+</description>
+				
+				<pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://github.io/consejos-invierno</link>
+				<guid isPermaLink="true">https://github.io/consejos-invierno</guid>
+			</item>
+		
+			<item>
+				<title>Crónica: Ruta por Picos de Europa</title>
+				
+					<dc:creator>Hugo Colio</dc:creator>
+				
+				
+					<description>&lt;p&gt;El pasado domingo realizamos una travesía de &lt;strong&gt;18 kilómetros&lt;/strong&gt; por los Picos de Europa con un desnivel de 850 metros.&lt;/p&gt;
+</description>
+				
+				<pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+				<link>https://github.io/ruta-picos</link>
+				<guid isPermaLink="true">https://github.io/ruta-picos</guid>
+			</item>
+		
+	</channel>
+</rss>

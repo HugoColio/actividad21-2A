@@ -2,7 +2,7 @@ title:               Club de Senderismo Cantabria
 tagline:             Rutas, montaña y naturaleza
 description:         Web oficial del Club de Senderismo con tema Lagrange.
 url:                 "https://github.io"
-baseurl:                 "https://github.io"
+baseurl:             "/actividad21-2A"
 
 author:
   name:              "Hugo Colio"
@@ -21,14 +21,4 @@ plugins:
   - jekyll-seo-tag
 
 paginate:            5
-
-menu:
-  - { name: 'Sobre mí', url:                 "https://github.io"
-  - { name: 'Material', url:                 "https://github.io"
-  - { name: 'Archivo',  url:                 "https://github.io"
-
-social:
-  - { icon: 'github', link: 'https://github.com' }
-  - { icon: 'envelope', link: 'mailto:contacto@senderismocantabria.es' }
-
 rss-description:     Rutas y consejos del Club de Senderismo
