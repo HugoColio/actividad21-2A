@@ -5,7 +5,7 @@ menu:
 - {name: 'Contacto', url: 'contact'}
 
 social:
-- {icon: 'github', link: 'https://github.com/HugoColio'}
+- {icon: 'github', link: 'https://github.com'}
 - {icon: 'envelope', link: 'mailto:contacto@senderismocantabria.es'}
 
 disqus:
