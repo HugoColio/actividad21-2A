@@ -3,12 +3,7 @@ tagline:             Rutas, montaña y naturaleza
 description:         Web oficial del Club de Senderismo con tema Lagrange.
 url:                 "https://github.io"
 baseurl:             "/actividad21-2A"
-
-author:
-  name:              "Hugo Colio"
-  email:             "contacto@senderismocantabria.es"
-  twitter:           "clubsenderismo"
-  github:            "HugoColio"
+author:              "Hugo Colio"
 
 markdown:            kramdown
 highlighter:         rouge
